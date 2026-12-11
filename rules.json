@@ -1,0 +1,51 @@
+{
+  "lastChecked": "2026-12-11 00:00 HKT",
+  "verifiedDate": "2026-12-11",
+  "sources": [
+    {
+      "id": "hsbc-vs",
+      "name": "滙豐 Visa Signature",
+      "summary": "基本 0.4% 獎賞錢；Visa Signature 於「最紅自主獎賞」5 大類別額外 +1.2%，全選同一類別最高 3.6%。一般外幣費 1.95%。",
+      "url": "https://www.hsbc.com.hk/credit-cards/products/visa-signature/",
+      "hash": "",
+      "status": "ok",
+      "lastChanged": null
+    },
+    {
+      "id": "scb-smart",
+      "name": "渣打 Smart 卡",
+      "summary": "永久免外幣手續費 (0%)；指定特約商戶高達 5%（受每月簽賬門檻及上限限制）；一般簽賬 0.56%。",
+      "url": "https://www.sc.com/hk/credit-cards/smart/",
+      "hash": "",
+      "status": "ok",
+      "lastChanged": null
+    },
+    {
+      "id": "scb-cathay",
+      "name": "渣打國泰 Mastercard",
+      "summary": "合資格餐飲、酒店及海外簽賬 HK$4 = 1 里；一般本地簽賬 HK$6 = 1 里。一般外幣費 1.95%。",
+      "url": "https://www.sc.com/hk/credit-cards/cathay/",
+      "hash": "",
+      "status": "ok",
+      "lastChanged": null
+    },
+    {
+      "id": "hs-enjoy",
+      "name": "恒生 enJoy 卡",
+      "summary": "特約商戶高達 3X（惠康/萬寧/7-11/IKEA）或 4X（KFC/Pizza Hut/PHD）yuu 積分，基本 1X；200 分 = HK$1。外幣費 1.95%。",
+      "url": "https://www.hangseng.com/en-hk/personal/cards/products/co-branded/enjoy-card/",
+      "hash": "",
+      "status": "ok",
+      "lastChanged": null
+    },
+    {
+      "id": "citi-oct",
+      "name": "Citi 八達通信用卡",
+      "summary": "基本一般簽賬 0.5% 回贈；外幣費 1.95%。交通額外回贈涉及當期每月最低簽賬門檻及上限，未自動計入。",
+      "url": "https://www.citibank.com.hk/chinese/credit-cards/octopus-card/",
+      "hash": "",
+      "status": "ok",
+      "lastChanged": null
+    }
+  ]
+}
